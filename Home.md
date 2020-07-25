@@ -5,4 +5,4 @@ Welcome to the JuraJura wiki!
 - [링크 모음](https://docs.google.com/spreadsheets/d/1i4R0nC44-6Ghm5RJFGWre3XdEk-hMxiYyXnt3nUEBfs/edit#gid=0)
 
 ## 링크 모음에도 있지만 중요해서 바로 접근가능한 링크
-- [한재협님 기술 면접 키워드 저장소](https://github.com/JaeYeopHan/Interview_Question_for_Beginner)
+- [한재엽님 기술 면접 키워드 저장소](https://github.com/JaeYeopHan/Interview_Question_for_Beginner)
